@@ -12,7 +12,6 @@ public class caesar_cipher {
     }
    public static String encrypt(String text, int shift) {
         StringBuilder result = new StringBuilder();
-
         for (int i = 0; i < text.length(); i++) {
             char ch = text.charAt(i);
             if (Character.isUpperCase(ch)) {
@@ -28,3 +27,13 @@ public class caesar_cipher {
         return result.toString();
     }
 }
+
+// SAMPLE OUTPUTS:
+// ==============
+// Input: plaintext: HELLO, shift: 3
+// Output:
+//   Ciphertext: KHOOR
+//
+// Input: plaintext: ATTACK, shift: 5
+// Output:
+//   Ciphertext: FYYFHP
